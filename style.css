@@ -1,0 +1,686 @@
+body {
+       margin: 0;
+
+   .coiny-regular {
+  font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+.coiny-regular {
+  font-family: "Coiny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.creepster-regular {
+  font-family: "Creepster", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.jolly-lodger-regular {
+  font-family: "Jolly Lodger", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+}
+
+ 
+}
+
+ .header{
+    background-color:#1A1A1A; 
+   display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 30px  50px;
+border: none;
+ }
+ .logo {
+width: 100px;
+
+ }
+.head{
+background-color: rgb(199, 199, 199);
+color: rgb(34, 255, 18);
+padding: 10px;
+border: none;
+ 
+
+}
+.padding{
+padding: 20px;
+}
+.signup-btn {
+    background-color:rgb(199, 199, 199);
+    color: blueviolet;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.landing-page{
+ 
+background-color:rgb(0, 0, 0) ;
+justify-content: right;
+display: flow-root;
+padding: 30px  50px;
+align-items: center;
+border-radius:  0 0 50px 50px;
+}
+.intro{
+    color: rgb(199, 199, 199);
+    .logo {
+   margin-right: 50px;
+}
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    background-color: #bababa;
+    border-radius:  0 0 50px 50px;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-text button {
+    background-color: #16a4d8;
+    color: rgb(9, 9, 9);
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hero-text button:hover {
+    background-color: #0f7ea6;
+}
+
+.hero-image {
+    width: 45%;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+}
+.hero input {
+    padding: 8px 12px;
+    border: 2px solid #16a4d8;
+    border-radius: 50px;
+    margin-right: 10px;
+    outline: none;
+    font-size: 16px;
+    height: 30px;
+}
+
+.head input:focus {
+    border-color: #0f7ea6;
+    border-radius: 50px;
+  height: 30px;
+}
+/* تنسيق قسم المنتجات */
+.products-section {
+  padding: 40px 5%;
+  font-family: Arial, sans-serif;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* شبكة عرض البطاقات */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* تصميم البطاقة الواحدة */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* تأثير عند تحريك الماوس فوق البطاقة */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-title {
+  font-size: 1.1rem;
+  margin: 0 0 8px 0;
+  color: #222;
+}
+
+.product-desc {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #007bff; /* أو نفس لون زر Shop Now في موقعك */
+}
+
+.buy-btn {
+  background-color: #0084ff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.buy-btn:hover {
+  background-color: #0056b3;
+}
+/* قسم اتصل بنا */
+.contact-section {
+  background-color: #f8f9fa;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-container {
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.contact-container h2 {
+  margin-bottom: 8px;
+  color: #222;
+  font-size: 1.8rem;
+}
+
+.contact-container p {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+/* تنسيق الخانات والمدخلات */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #0084ff; /* نفس لون هوية متجرك */
+}
+
+/* زر الإرسال */
+.send-btn {
+  background-color: #0084ff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.2s ease;
+}
+
+.send-btn:hover {
+  background-color: #0056b3;
+}
+/* تنسيق قسم خيارات التواصل */
+.contact-info-section {
+  padding: 50px 5%;
+  background-color: #f9fafb;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.contact-info-container h2 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.contact-info-container p {
+  color: #666;
+  margin-bottom: 35px;
+  font-size: 1rem;
+}
+
+/* توزيع البطاقات */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* تصميم البطاقة الواحدة */
+.info-card {
+  background: #ffffff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #eee;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  border-color: #0084ff;
+}
+
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.info-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.info-card p {
+  font-size: 0.9rem;
+  color: #0084ff;
+  font-weight: bold;
+  margin: 0;
+  word-break: break-all;
+}
+/* النافذة المنبثقة الخلفية */
+.modal {
+  display: none; 
+  position: fixed; 
+  z-index: 1000; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  background-color: rgba(0, 0, 0, 0.6); 
+  justify-content: center;
+  align-items: center;
+}
+
+/* صندوق الاستمارة */
+.modal-content {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 420px;
+  direction: rtl;
+  text-align: right;
+  position: relative;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+  position: absolute;
+  left: 20px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+}
+
+.selected-product-text {
+  color: #0084ff;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.submit-order-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.submit-order-btn:hover {
+  background-color: #218838;
+}
+/* ==========================================
+   تحسينات التجاوب مع شاشات الهواتف (Media Queries)
+   ========================================== */
+
+@media (max-width: 768px) {
+  
+  /* 1. ضبط شريط الملاحة العلوي */
+  header, nav {
+    flex-direction: column;
+    padding: 10px 15px;
+    text-align: center;
+  }
+  
+  nav a {
+    margin: 5px 10px;
+    font-size: 14px;
+  }
+
+  /* 2. ضبط قسم Hero (الترتيب عمودياً) */
+  .hero, #home {
+    flex-direction: column-reverse; /* الصورة أولاً ثم النص أو العكس */
+    padding: 20px 15px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+
+  .hero-img img, .hero img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  /* جعل زر Shop Now وخانة البحث مرتبين عمودياً لسهولة الاستخدام */
+  .search-container, .hero-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    align-items: center;
+  }
+
+  #searchInput, .search-container input {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px; /* 16px تمنع الهاتف من عمل Zoom تلقائي عند الكتابة */
+  }
+
+  /* 3. ضبط شبكة المنتجات (بطاقة واحدة بكل سطر) */
+  .products-grid, .services-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .product-card, .box {
+    width: 95% !important; /* جعل البطاقة تأخذ كامل عرض الشاشة تقريباً */
+    max-width: 350px;
+  }
+
+  .product-card img, .box img {
+    width: 100%;
+    height: auto;
+  }
+
+  /* 4. ضبط نموذج الاتصال (Contact Form) */
+  .contact-form, #contact form {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .contact-form input, 
+  .contact-form textarea {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
+/* ==========================================
+   تحسينات التصميم العام والبطاقات الاحترافية
+   ========================================== */
+
+:root {
+  --primary-color: #0066ff;
+  --primary-hover: #0052cc;
+  --bg-gradient: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  --card-bg: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+/* 1. خلفية الصفحة الخطية */
+body {
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. تحسين قسم الـ Hero */
+.hero, #home {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  margin: 20px auto;
+  max-width: 1100px;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(45deg, #0066ff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+/* 3. بطاقات المنتجات الاحترافية */
+.product-card, .box {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid rgba(229, 231, 235, 0.8);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease-in-out;
+  position: relative;
+  overflow: hidden;
+}
+
+/* تأثير التكبير العائم عند تحريك الماوس */
+.product-card:hover, .box:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.product-card img, .box img {
+  border-radius: 12px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.03);
+}
+
+/* 4. الأزرار (Buttons) */
+.btn, .buy-btn, .submit-order-btn {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 4px 12px rgba(0, 102, 255, 0.25);
+}
+
+.btn:hover, .buy-btn:hover {
+  background-color: var(--primary-hover);
+  transform: scale(1.02);
+}
+
+/* 5. نموذج الاتصال (Contact Form) */
+.contact-form, #contact form {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #e5e7eb;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 12px 16px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
+}
+.modal-content {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+  width: 95%;
+  max-width: 480px; /* توسيع العرض قليلاً ليناسب الحقول الجديدة */
+  direction: rtl;
+  text-align: right;
+  position: relative;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  max-height: 90vh;
+  overflow-y: auto; /* إضافة شريط تمرير داخلي إذا كانت الشاشة قصيرة */
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background-color: #f9fafb;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0066ff;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
+}

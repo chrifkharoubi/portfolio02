@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<head>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coiny&family=Creepster&family=Jolly+Lodger&display=swap" rel="stylesheet">
+
+<title>neox store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+ <div class="header" style="background-color:#1A1A1A; border: rgb(6, 176, 255)  solid;">      
+<img class="logo" src="pic/2c13033c-1319-46b0-8e10-16af84280d7f.jpeg" alt="">
+<div class="head" >
+<a class="padding" href="#hero">home</a>
+<a class="padding" href="#contact">contact us</a>
+<a class="padding" href="#products">our products</a>
+</div>
+
+
+    </div>
+  <section id="hero" class="hero">
+    <div class="hero-text">
+        <h1>Welcome to Neox Store</h1>
+        <p>
+            Buy Game Pass, gift cards, streaming subscriptions,
+            and digital products with fast delivery and secure payments.
+        </p>
+        
+        <button>Shop Now</button>
+         
+         <!-- خانة البحث -->
+<input type="text" id="searchInput" placeholder="Search...">
+    </div>
+
+    <div class="hero-image">
+        <img src="3e36c194-a5fd-456a-871f-41d08f21d18a.jpeg" alt="Neox Store">
+    </div>
+</section>
+<div class="box product-card">
+  <!-- شارة منتج مميز -->
+  <span style="position: absolute; top: 15px; left: 15px; background: #22c55e; color: white; padding: 4px 10px; border-radius: 20px; font-size: 12px; font-weight: bold;">Instant Delivery</span>
+  
+  <img src="gamepass.jpg" alt="Xbox Game Pass">
+  <h2>Xbox Game Pass Ultimate</h2>
+  <p>1 Month Subscription for PC & Console.</p>
+  
+  <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px;">
+    <span style="font-size: 1.2rem; font-weight: bold; color: #0066ff;">3500 DA</span>
+    <button class="buy-btn" onclick="openModal('Xbox Game Pass Ultimate')">Buy Now</button>
+  </div>
+</div>
+<!-- قسم عرض المنتجات -->
+<section class="products-section">
+  <h2 class="section-title">Our Products</h2>
+  
+  <div class="products-container">
+    
+    <!-- بطاقة المنتج الأول -->
+    <div class="product-card">
+      <img src="images.jpeg" alt="Game Pass" class="product-img">
+      <div class="product-info">
+        <h3 class="product-title">Xbox Game Pass Ultimate</h3>
+        <p class="product-desc">1 Month Subscription for PC & Console.</p>
+        <div class="product-bottom">
+          <span class="price">3500DA</span>
+      <button class="buy-btn" onclick="openModal('Xbox Game Pass Ultimate')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- بطاقة المنتج الثاني -->
+    <div class="product-card">
+      <img src="netflix-premium-1-month_main_11.jpg" alt="Netflix" class="product-img">
+      <div class="product-info">
+        <h3 class="product-title">Netflix Premium</h3>
+        <p class="product-desc">4K UHD Subscription - 1 Month.</p>
+        <div class="product-bottom">
+          <span class="price">2000DA</span>
+   <button class="buy-btn" onclick="openModal('Netflix Premium')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- بطاقة المنتج الثالث -->
+    <div class="product-card">
+      <img src="download.jpeg" alt="Social Boost" class="product-img">
+      <div class="product-info">
+        <h3 class="product-title">Social Media Boost</h3>
+        <p class="product-desc">1000 Followers & Likes Package.</p>
+        <div class="product-bottom">
+          <span class="price">500DA</span>
+        <button class="buy-btn" onclick="openModal('Social Media Boost')">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+<!-- قسم اتصل بنا -->
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>Have any questions or need support? Send us a message!</p>
+
+    <!-- 1. أضف action و method هنا -->
+    <form class="contact-form" action="https://formspree.io/f/xaewwwap" method="POST">
+      
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <!-- 2. أضف name="name" -->
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <!-- 3. أضف name="email" -->
+        <input type="email" id="email" name="email" placeholder="name@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <!-- 4. أضف name="message" -->
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="send-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+<!-- قسم معطيات التواصل -->
+<section class="contact-info-section">
+  <div class="contact-info-container">
+    <h2>Get in Touch</h2>
+    <p>Feel free to contact us through any of the platforms below:</p>
+
+    <div class="cards-grid">
+      
+      <!-- بطاقة البريد الإلكتروني -->
+      <a href="mailto:chrifkharoubi13@gmail.com" class="info-card">
+        <div class="card-icon">✉️</div>
+        <h3>Email Us</h3>
+        <p>chrifkharoubi@gmail.com</p>
+      </a>
+
+      <!-- بطاقة الهاتف / واتساب -->
+      <a href="https://wa.me/213772475184" target="_blank" class="info-card">
+        <div class="card-icon">📞</div>
+        <h3>Phone / WhatsApp</h3>
+        <p>+213 7 72 47 51 84</p>
+      </a>
+
+      <!-- بطاقة إنستغرام -->
+      <a href="https://www.instagram.com/neox_store_online/" target="_blank" class="info-card instagram">
+        <div class="card-icon">📸</div>
+        <h3>Instagram</h3>
+        <p>@neox_store_online</p>
+      </a>
+
+      <!-- بطاقة فيسبوك -->
+      <a href="https://facebook.com/" target="_blank" class="info-card facebook">
+        <div class="card-icon">🌐</div>
+        <h3>Facebook Page</h3>
+        <p>Neox Store</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<script>
+  // 1. تحديد خانة البحث وكل بطاقات المنتجات
+  const searchInput = document.getElementById('searchInput');
+  const productCards = document.querySelectorAll('.product-card');
+
+  // 2. الاستماع لكتابة المستخدم في الخانة
+  searchInput.addEventListener('input', function() {
+    const filterText = searchInput.value.toLowerCase().trim();
+
+    productCards.forEach(card => {
+      // جلب عنوان المنتج
+      const title = card.querySelector('.product-title').textContent.toLowerCase();
+      
+      // إذا كان اسم المنتج يحتوي على الكلمة المكتوبة نكتفي بإظهاره، وإلا نخفيه
+      if (title.includes(filterText)) {
+        card.style.display = "flex"; // إظهار البطاقة
+      } else {
+        card.style.display = "none"; // إخفاء البطاقة
+      }
+    });
+  });
+</script>
+
+
+<!-- نافذة الطلب المنبثقة (Checkout Modal) -->
+<div id="checkoutModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2>تأكيد الطلب</h2>
+    <p id="modalProductName" class="selected-product-text"></p>
+
+    <form id="orderForm" action="https://formspree.io/f/xaewwwap" method="post">
+      <div class="form-group">
+        <label>الاسم واللقب:</label>
+        <input type="text" id="custName" required placeholder="أدخل اسمك الكامل">
+      </div>
+
+      <div class="form-group">
+        <label>رقم الهاتف:</label>
+        <input type="tel" id="custPhone" required placeholder="06XXXXXXXX">
+      </div>
+
+      <div class="form-group">
+        <label>الولاية:</label>
+        <select id="custState" required>
+          <option value="" disabled selected>اختر الولاية...</option>
+          <option value="01 - Adrar">01 - Adrar (أدرار)</option>
+          <option value="02 - Chlef">02 - Chlef (الشلف)</option>
+          <option value="03 - Laghouat">03 - Laghouat (الأغواط)</option>
+          <option value="04 - Oum El Bouaghi">04 - Oum El Bouaghi (أم البواقي)</option>
+          <option value="05 - Batna">05 - Batna (باتنة)</option>
+          <option value="06 - Béjaïa">06 - Béjaïa (بجاية)</option>
+          <option value="07 - Biskra">07 - Biskra (بسكرة)</option>
+          <option value="08 - Béchar">08 - Béchar (بشار)</option>
+          <option value="09 - Blida">09 - Blida (البليدة)</option>
+          <option value="10 - Bouira">10 - Bouira (البويرة)</option>
+          <option value="11 - Tamanrasset">11 - Tamanrasset (تمنراست)</option>
+          <option value="12 - Tébessa">12 - Tébessa (تبسة)</option>
+          <option value="13 - Tlemcen">13 - Tlemcen (تلمسان)</option>
+          <option value="14 - Tiaret">14 - Tiaret (تيارت)</option>
+          <option value="15 - Tizi Ouzou">15 - Tizi Ouzou (تيزي وزو)</option>
+          <option value="16 - Alger">16 - Alger (الجزائر)</option>
+          <option value="17 - Djelfa">17 - Djelfa (الجلفة)</option>
+          <option value="18 - Jijel">18 - Jijel (جيجل)</option>
+          <option value="19 - Sétif">19 - Sétif (سطيف)</option>
+          <option value="20 - Saïda">20 - Saïda (سعيدة)</option>
+          <option value="21 - Skikda">21 - Skikda (سكيكدة)</option>
+          <option value="22 - Sidi Bel Abbès">22 - Sidi Bel Abbès (سيدي بلعباس)</option>
+          <option value="23 - Annaba">23 - Annaba (عنابة)</option>
+          <option value="24 - Guelma">24 - Guelma (قالمة)</option>
+          <option value="25 - Constantine">25 - Constantine (قسنطينة)</option>
+          <option value="26 - Médéa">26 - Médéa (المدية)</option>
+          <option value="27 - Mostaganem">27 - Mostaganem (مستغانم)</option>
+          <option value="28 - M'Sila">28 - M'Sila (المسيلة)</option>
+          <option value="29 - Mascara">29 - Mascara (معسكر)</option>
+          <option value="30 - Ouargla">30 - Ouargla (ورقلة)</option>
+          <option value="31 - Oran">31 - Oran (وهران)</option>
+          <option value="32 - El Bayadh">32 - El Bayadh (البيض)</option>
+          <option value="33 - Illizi">33 - Illizi (إليزي)</option>
+          <option value="34 - Bordj Bou Arréridj">34 - Bordj Bou Arréridj (برج بوعريريج)</option>
+          <option value="35 - Boumerdès">35 - Boumerdès (بومرداس)</option>
+          <option value="36 - El Tarf">36 - El Tarf (الطارف)</option>
+          <option value="37 - Tindouf">37 - Tindouf (تندوف)</option>
+          <option value="38 - Tissemsilt">38 - Tissemsilt (تيسمسيلت)</option>
+          <option value="39 - El Oued">39 - El Oued (الوادي)</option>
+          <option value="40 - Khenchela">40 - Khenchela (خنشلة)</option>
+          <option value="41 - Souk Ahras">41 - Souk Ahras (سوق أهراس)</option>
+          <option value="42 - Tipaza">42 - Tipaza (تيبازة)</option>
+          <option value="43 - Mila">43 - Mila (ميلة)</option>
+          <option value="44 - Aïn Defla">44 - Aïn Defla (عين الدفلى)</option>
+          <option value="45 - Naâma">45 - Naâma (النعامة)</option>
+          <option value="46 - Aïn Témouchent">46 - Aïn Témouchent (عين تموشنت)</option>
+          <option value="47 - Ghardaïa">47 - Ghardaïa (غرداية)</option>
+          <option value="48 - Relizane">48 - Relizane (غليزان)</option>
+          <option value="49 - Timimoun">49 - Timimoun (تيميمون)</option>
+          <option value="50 - Bordj Badji Mokhtar">50 - Bordj Badji Mokhtar (برج باجي مختار)</option>
+          <option value="51 - Ouled Djellal">51 - Ouled Djellal (أولاد جلال)</option>
+          <option value="52 - Béni Abbès">52 - Béni Abbès (بني عباس)</option>
+          <option value="53 - In Salah">53 - In Salah (عين صالح)</option>
+          <option value="54 - In Guezzam">54 - In Guezzam (عين قزام)</option>
+          <option value="55 - Touggourt">55 - Touggourt (تقرت)</option>
+          <option value="56 - Djanet">56 - Djanet (جانت)</option>
+          <option value="57 - El M'Ghair">57 - El M'Ghair (المغير)</option>
+          <option value="58 - El Meniaa">58 - El Meniaa (المنيعة)</option>
+          <option value="59 - Aflou">59 - Aflou (أفلو)</option>
+          <option value="60 - Barika">60 - Barika (بريكة)</option>
+          <option value="61 - Ksar Chellala">61 - Ksar Chellala (قصر الشلالة)</option>
+          <option value="62 - Aïn Oussera">62 - Aïn Oussera (عين وسارة)</option>
+          <option value="63 - M'Saâd">63 - M'Saâd (مسعد)</option>
+          <option value="64 - Bou Saâda">64 - Bou Saâda (بوسعادة)</option>
+          <option value="65 - El Kantara">65 - El Kantara (القنطرة)</option>
+          <option value="66 - El Abiodh Sidi Cheikh">66 - El Abiodh Sidi Cheikh (الأبيض سيدي الشيخ)</option>
+          <option value="67 - El Guerara">67 - El Guerara (القرارة)</option>
+          <option value="68 - Touggourt Sub">68 - Touggourt Sub (تقرت فرعية)</option>
+          <option value="69 - Djanet Sub">69 - Djanet Sub (جانت فرعية)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>العنوان التفصيلي:</label>
+        <textarea id="custAddress" rows="2" placeholder="البلدية، الحي..." required></textarea>
+      </div>
+
+      <button type="submit" class="submit-order-btn">تأكيد إرسال الطلب</button>
+    </form>
+  </div>
+</div>
+
+
+
+<script>
+  let selectedProduct = "";
+
+  // فتح النافذة المنبثقة
+  function openModal(productName) {
+    selectedProduct = productName;
+    document.getElementById('modalProductName').textContent = "المنتج: " + productName;
+    document.getElementById('checkoutModal').style.display = "flex";
+  }
+
+  // إغلاق النافذة
+  function closeModal() {
+    document.getElementById('checkoutModal').style.display = "none";
+  }
+
+  // إرسال الطلب للواتساب عند ضغط إرسال
+  document.getElementById('orderForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // 1. اكتب رقمك الخاص بالواتساب هنا
+    const myPhoneNumber = "213772475184"; 
+
+    // 2. جمع البيانات
+    const name = document.getElementById('custName').value;
+    const phone = document.getElementById('custPhone').value;
+    const state = document.getElementById('custState').value;
+    const address = document.getElementById('custAddress').value;
+
+    // 3. تجهيز نص الرسالة
+    const text = `🛍️ *طلب جديد من Neox Store*%0A%0A` +
+                 `📦 *المنتج:* ${encodeURIComponent(selectedProduct)}%0A` +
+                 `👤 *الاسم:* ${encodeURIComponent(name)}%0A` +
+                 `📞 *الهاتف:* ${encodeURIComponent(phone)}%0A` +
+                 `📍 *الولاية:* ${encodeURIComponent(state)}%0A` +
+                 `🏠 *العنوان:* ${encodeURIComponent(address)}`;
+
+    // 4. التوجيه للواتساب مباشرة
+    window.open(`https://wa.me/${myPhoneNumber}?text=${text}`, '_blank');
+    
+    closeModal();
+  });
+</script>
+
+<!-- نافذة الطلب المنبثقة (Checkout Modal) -->
+<div id="checkoutModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <h2>تأكيد الطلب</h2>
+    <p id="modalProductName" class="selected-product-text"></p>
+
+    <form id="orderForm" action="https://formspree.io/f/xaewwwap" method="POST">
+      
+      <!-- حقل اسم المنتج المخفي أو المعروض -->
+      <input type="hidden" id="custProduct" name="product">
+
+      <div class="form-group">
+        <label>الاسم واللقب:</label>
+        <input type="text" id="custName" name="name" required placeholder="أدخل اسمك الكامل">
+      </div>
+
+      <div class="form-group">
+        <label>رقم الهاتف:</label>
+        <input type="tel" id="custPhone" name="phone" required placeholder="06XXXXXXXX">
+      </div>
+
+      <!-- قائمة الولايات -->
+      <div class="form-group">
+        <label>الولاية:</label>
+        <select id="custState" name="state" required onchange="updateCommunes()">
+          <option value="" disabled selected>اختر الولاية...</option>
+          <option value="Adrar">01 - أدرار (Adrar)</option>
+          <option value="Chlef">02 - الشلف (Chlef)</option>
+          <option value="Laghouat">03 - الأغواط (Laghouat)</option>
+          <option value="Oum El Bouaghi">04 - أم البواقي (Oum El Bouaghi)</option>
+          <option value="Batna">05 - باتنة (Batna)</option>
+          <option value="Bejaia">06 - بجاية (Béjaïa)</option>
+          <option value="Biskra">07 - بسكرة (Biskra)</option>
+          <option value="Bechar">08 - بشار (Béchar)</option>
+          <option value="Blida">09 - البليدة (Blida)</option>
+          <option value="Bouira">10 - البويرة (Bouira)</option>
+          <option value="Tamanrasset">11 - تمنراست (Tamanrasset)</option>
+          <option value="Tebessa">12 - تبسة (Tébessa)</option>
+          <option value="Tlemcen">13 - تلمسان (Tlemcen)</option>
+          <option value="Tiaret">14 - تيارت (Tiaret)</option>
+          <option value="Tizi Ouzou">15 - تيزي وزو (Tizi Ouzou)</option>
+          <option value="Alger">16 - الجزائر (Alger)</option>
+          <option value="Djelfa">17 - الجلفة (Djelfa)</option>
+          <option value="Jijel">18 - جيجل (Jijel)</option>
+          <option value="Setif">19 - سطيف (Sétif)</option>
+          <option value="Saida">20 - سعيدة (Saïda)</option>
+          <option value="Skikda">21 - سكيكدة (Skikda)</option>
+          <option value="Sidi Bel Abbes">22 - سيدي بلعباس (Sidi Bel Abbès)</option>
+          <option value="Annaba">23 - عنابة (Annaba)</option>
+          <option value="Guelma">24 - قالمة (Guelma)</option>
+          <option value="Constantine">25 - قسنطينة (Constantine)</option>
+          <option value="Medea">26 - المدية (Médéa)</option>
+          <option value="Mostaganem">27 - مستغانم (Mostaganem)</option>
+          <option value="M'Sila">28 - المسيلة (M'Sila)</option>
+          <option value="Mascara">29 - معسكر (Mascara)</option>
+          <option value="Ouargla">30 - ورقلة (Ouargla)</option>
+          <option value="Oran">31 - وهران (Oran)</option>
+          <option value="El Bayadh">32 - البيض (El Bayadh)</option>
+          <option value="Illizi">33 - إليزي (Illizi)</option>
+          <option value="Bordj Bou Arreridj">34 - برج بوعريريج (Bordj Bou Arréridj)</option>
+          <option value="Boumerdes">35 - بومرداس (Boumerdès)</option>
+          <option value="El Tarf">36 - الطارف (El Tarf)</option>
+          <option value="Tindouf">37 - تندوف (Tindouf)</option>
+          <option value="Tissemsilt">38 - تيسمسيلت (Tissemsilt)</option>
+          <option value="El Oued">39 - الوادي (El Oued)</option>
+          <option value="Khenchela">40 - خنشلة (Khenchela)</option>
+          <option value="Souk Ahras">41 - سوق أهراس (Souk Ahras)</option>
+          <option value="Tipaza">42 - تيبازة (Tipaza)</option>
+          <option value="Mila">43 - ميلة (Mila)</option>
+          <option value="Ain Defla">44 - عين الدفلى (Aïn Defla)</option>
+          <option value="Naama">45 - النعامة (Naâma)</option>
+          <option value="Ain Temouchent">46 - عين تموشنت (Aïn Témouchent)</option>
+          <option value="Ghardaia">47 - غرداية (Ghardaïa)</option>
+          <option value="Relizane">48 - غليزان (Relizane)</option>
+          <option value="Timimoun">49 - تيميمون (Timimoun)</option>
+          <option value="Bordj Badji Mokhtar">50 - برج باجي مختار (Bordj Badji Mokhtar)</option>
+          <option value="Ouled Djellal">51 - أولاد جلال (Ouled Djellal)</option>
+          <option value="Beni Abbes">52 - بني عباس (Béni Abbès)</option>
+          <option value="In Salah">53 - عين صالح (In Salah)</option>
+          <option value="In Guezzam">54 - عين قزام (In Guezzam)</option>
+          <option value="Touggourt">55 - تقرت (Touggourt)</option>
+          <option value="Djanet">56 - جانت (Djanet)</option>
+          <option value="El M'Ghair">57 - المغير (El M'Ghair)</option>
+          <option value="El Meniaa">58 - المنيعة (El Meniaa)</option>
+        </select>
+      </div>
+
+      <!-- قائمة البلديات المتغيرة حسب الولاية -->
+      <div class="form-group">
+        <label>البلدية:</label>
+        <select id="custCommune" name="commune" required>
+          <option value="" disabled selected>اختر الولاية أولاً...</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>العنوان التفصيلي (الحي، الشارع):</label>
+        <textarea id="custAddress" name="address" rows="2" placeholder="أدخل اسم الحي أو الشارع..." required></textarea>
+      </div>
+
+      <button type="submit" class="submit-order-btn">تأكيد إرسال الطلب</button>
+    </form>
+  </div>
+</div>
+<script>
+  // قاعدة بيانات مصغرة للبلديات (يمكنك إضافة المزيد لكل ولاية بكل سهولة)
+  const communesData = {
+    "Relizane": ["غليزان", "وادي رهيو", "مازونة", "منداس", "المطمر", "سيدي امحمد بن علي", "حمادي كروما", "يلل", "سيدي سعادة", "اميزور"],
+    "Alger": ["الجزائر الوسطى", "سيدي امحمد", "الأبيار", "بن عكنون", "بوزريعة", "حيدرة", "باب الوادي", "الدار البيضاء", "برج البحري", "القصبة"],
+    "Oran": ["وهران", "السانية", "بئر الجير", "الارزيو", "بوتليليس", "حاسي بونيف", "سيدي الشحمي", "مسرغين"],
+    "Chlef": ["الشلف", "تنس", "بوقادير", "الشطية", "الزاوية المقرنية", "أولاد فارس"],
+    "Blida": ["البليدة", "بوفاريك", "العريشة", "موزاية", "الأربعاء", "الصومعة", "شفة"]
+    // ملاحظة: الولايات الأخرى التي لم تذكر هنا ستعطي خياراً افتراضياً يمكنك توسيعه لاحقاً
+  };
+
+  function openModal(productName) {
+    document.getElementById('custProduct').value = productName;
+    document.getElementById('modalProductName').textContent = "المنتج: " + productName;
+    document.getElementById('checkoutModal').style.display = 'flex';
+  }
+
+  function closeModal() {
+    document.getElementById('checkoutModal').style.display = 'none';
+  }
+
+  // دالة لتحديث قائمة البلديات بناءً على الولاية المختارة
+  function updateCommunes() {
+    const stateSelect = document.getElementById('custState');
+    const communeSelect = document.getElementById('custCommune');
+    const selectedState = stateSelect.value;
+
+    // تفريغ القائمة القديمة
+    communeSelect.innerHTML = '<option value="" disabled selected>اختر البلدية...</option>';
+
+    // جلب البلديات الخاصة بالولاية
+    const communes = communesData[selectedState] || ["بلدية المركز", "بلدية أخرى"];
+
+    communes.forEach(commune => {
+      const option = document.createElement('option');
+      option.value = commune;
+      option.textContent = commune;
+      communeSelect.appendChild(option);
+    });
+  }
+</script>
+
+
+
+</body>
+</html>
